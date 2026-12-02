@@ -26,6 +26,7 @@
 <body>
 {% if site.gtm %}<noscript><iframe src="https://www.googletagmanager.com/ns.html?id={{ site.gtm }}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>{% endif %}
 <a class="skip" href="#main">Skip to content</a>
+{% if promo.show %}{% include "promo-bar.njk" %}{% endif %}
 <header class="site-header{% if homeHero %} is-overlay{% endif %}">
   <div class="wrap header-row">
     <a class="brand" href="/" aria-label="Charter Fishing Tampa Bay, home"><img src="/images/cftb-logo-v3.webp" alt="Charter Fishing Tampa Bay logo" width="320" height="293"></a>
@@ -99,6 +100,6 @@
   </div>
 </footer>
 {% if site.chatWidget %}<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="{{ site.chatWidget }}" defer></script>{% endif %}
-<script>(function(){var h=document.querySelector(".site-header");function f(){h.classList.toggle("is-scrolled",window.scrollY>40)}f();window.addEventListener("scroll",f,{passive:true});})();</script>
+<script>(function(){var h=document.querySelector(".site-header"),b=document.querySelector(".promo-bar"),o=h.classList.contains("is-overlay");function f(){h.classList.toggle("is-scrolled",window.scrollY>40);if(b&&o){h.style.top=Math.max(0,b.offsetHeight-window.scrollY)+"px"}}f();window.addEventListener("scroll",f,{passive:true});window.addEventListener("resize",f);})();</script>
 </body>
 </html>

@@ -7,6 +7,8 @@ h1: Tampa Bay Fishing Charters
 wide: true
 intro: "Nine trips run by four captains, each on his own boat. Every price is per boat, not per person, and covers your captain, rods, reels, tackle and bait."
 ---
+{% if promo.show %}{% include "promo-callout.njk" %}{% endif %}
+
 ## Fishing charters by the water you want
 
 <div class="trip-grid-cards wide">{% for t in trips %}{% if t.group == "water" %}{% include "trip-card.njk" %}{% endif %}{% endfor %}</div>
@@ -18,6 +20,10 @@ intro: "Nine trips run by four captains, each on his own boat. Every price is pe
 ## Every trip includes
 
 Your captain, rods, reels, tackle and bait, plus bottled water and ice. Saltwater fishing licenses are covered; crappie anglers bring a Florida freshwater license. Reserve with a 10% deposit, refunded if weather cancels the trip.
+
+## Gratuity
+
+Gratuity for your captain and crew is not included in the trip price and is always appreciated.
 
 ## Where trips leave from
 

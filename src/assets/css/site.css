@@ -376,3 +376,14 @@ form .check input{width:auto;margin-top:4px}
 .report-photos figcaption{grid-column:1/-1;font-size:15px;margin-top:2px}
 @media (max-width:560px){.report-photos{gap:6px}}
 .post-img{object-position:center 35%}
+/* December 2026 promo (switch off in src/_data/promo.json) */
+.promo-bar{background:var(--accent);color:var(--navy-dark);position:relative;z-index:60}
+.promo-bar-inner{display:flex;align-items:center;justify-content:center;gap:8px 18px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap;text-align:center}
+.promo-bar p{margin:0;font-size:16px;line-height:1.35}
+.promo-btn{min-height:40px;padding:8px 16px;font-size:13px}
+.promo-callout{background:var(--sand);border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:22px 26px;margin:8px 0 8px}
+.prose .promo-callout p{margin:0 0 10px}
+.prose .promo-callout-head{font-size:20px;color:var(--navy-dark)}
+.prose .promo-fine{font-size:14px;color:var(--ink);line-height:1.5}
+.promo-callout .btn{margin-top:6px}
+@media (max-width:600px){.promo-bar-inner{display:block;padding-top:8px;padding-bottom:8px;font-size:14px;line-height:1.4}.promo-bar p{display:inline;font-size:14px}.promo-btn{display:inline;min-height:0;padding:0;margin-left:4px;background:none;color:var(--navy-dark);font-size:14px;letter-spacing:0;text-transform:none;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}.promo-btn:hover{background:none;color:var(--navy-dark);transform:none}.prose .promo-callout-head{font-size:18px}.promo-callout{padding:18px 18px}}
