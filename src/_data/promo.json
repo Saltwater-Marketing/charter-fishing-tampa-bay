@@ -2,6 +2,5 @@
   "_note": "December 2026 promo. Set show to false to remove the top banner on every page and the callout on the Charters page. Must come down January 1, 2027 unless the client extends it.",
   "show": true,
   "label": "December Special:",
-  "text": "Book a trip in December and get $150 off your next trip.",
-  "finePrint": "Offer applies to trips booked between December 1 and December 31, 2026. $150 credit applies to [a future trip taken by (date)]. [One credit per booking. Can't be combined with other offers.] [How to redeem: mention the offer when booking your next trip.]"
+  "text": "Book a trip in December and get $150 off your next trip."
 }
