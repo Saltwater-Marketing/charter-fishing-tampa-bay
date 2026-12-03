@@ -12,7 +12,7 @@ opening:
   - "In September 2026, red grouper and red snapper led the offshore bite, with mangrove, lane and vermilion snapper mixed in."
 rates: [["6 hours","$950"],["8 hours","$1,150"]]
 rateNote: Price per boat for up to 4 guests. 5th guest +$75, 6th +$150.
-captains: [["Capt. Ashmore","ashmore"],["Capt. Hahn","hahn"]]
+captains: [["Capt. Hahn","hahn"],["Capt. Ashmore","ashmore"]]
 guests: Up to 6
 departs: "A ramp around Tampa Bay chosen for the day's weather; your captain confirms when you book"
 times: "8:00 AM for 6 or 8 hours; 1:00 PM for 6 hours"
@@ -39,9 +39,9 @@ Capt. Ashmore's trip notes put it this way: "All your favorite bottom fish and w
 
 ## Two captains, two specialties
 
-Capt. Ashmore has fished the Tampa Bay area and Central Florida for more than 40 years and holds a USCG Master license for vessels up to 100 gross tons.
+Capt. Hahn runs most of our offshore trips. He is a certified Master Diver who has been underwater on the wrecks and ledges he fishes, and he runs a 25 foot Sailfish center console with room for six.
 
-Capt. Hahn is a certified Master Diver. He has been underwater on the wrecks and ledges he fishes, and he runs a 25 foot Sailfish center console with room for six. Read more about both on [Our Captains](/about/).
+Capt. Ashmore runs the rest. He has fished the Tampa Bay area and Central Florida for more than 40 years and holds a USCG Master license for vessels up to 100 gross tons. Read more about both on [Our Captains](/about/).
 
 > "Captain took us to all his best spots and it was fish on every stop we did !! we had lotta variety of bait to make sure we can catch whatevar was out there." Davi C., with Capt. Hahn
 

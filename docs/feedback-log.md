@@ -2,6 +2,17 @@
 
 Every website change, newest at the top.
 
+## December 3, 2026: Offshore captain and Capt. Gonzalez bio corrections
+
+Requested by the client (Capt. Ashmore), relayed by SWM.
+
+- Capt. Hahn runs most offshore trips; Capt. Ashmore runs the rest.
+  - Home page, "Offshore Fishing Past the Nine Mile Line" section: now says Capt. Hahn runs most offshore trips and Capt. Ashmore the rest ("your captain calls it straight" instead of "he").
+  - Home page "Meet Our Captains" cards and Our Captains page (/about/) bios: Capt. Hahn runs most offshore trips; Capt. Ashmore runs some.
+  - Offshore page (/offshore-fishing/): Capt. Hahn listed first and described as running most trips, Capt. Ashmore the rest.
+- Capt. Gonzalez home page card: removed "One family's shark trip with him landed an 80 pound bull." (client: they catch much larger). Replaced with a line from a real Google review (Kim H., May 2025): Guests say he "knows the bay like the back of his hand."
+- Not changed: the 80 pound bull shark still appears in Jason P.'s word-for-word review on the Shark page and as a highlight on the Reviews page.
+
 ## December 2, 2026: Gratuity note and December promo (live)
 
 Requested by Danny (SWM brief "CFTB website changes: gratuity, December promo").
