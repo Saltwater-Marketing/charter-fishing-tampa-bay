@@ -2,6 +2,12 @@
 
 Every website change, newest at the top.
 
+## December 11, 2026: December promo taken down
+
+Requested by SWM: the December Special is not ready yet.
+
+- Set `"show": false` in `src/_data/promo.json`. This removes the orange banner on every page and the promo callout on the Charters page. The promo files and text are kept, so it can go back up by setting `"show": true`.
+
 ## December 3, 2026: Offshore captain and Capt. Gonzalez bio corrections
 
 Requested by the client (Capt. Ashmore), relayed by SWM.
