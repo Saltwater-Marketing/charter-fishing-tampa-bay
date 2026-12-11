@@ -1,6 +1,6 @@
 {
   "_note": "December 2026 promo. Set show to false to remove the top banner on every page and the callout on the Charters page. Must come down January 1, 2027 unless the client extends it.",
-  "show": true,
+  "show": false,
   "label": "December Special:",
   "text": "Book a trip in December and get $150 off your next trip in 2027."
 }
