@@ -11,9 +11,9 @@ heroImg: charter-boat-dock
 
 <img src="/images/guest-redfish-mangroves.webp" alt="Guest holding a redfish in front of the mangroves on Tampa Bay" loading="lazy" width="1400" height="1067">
 
-Ruskin is home base for Capt. Pruner. His trips leave from 611 Destiny Drive, at Hooks Waterfront Bar and Grill, and he can pick guests up from hotels and docks in Ruskin.
+All of our captains pick guests up at Hooks Waterfront Bar and Grill, 611 Destiny Drive in Ruskin.
 
-From there he fishes the grass flats, mangroves and docks of the bay, from Bradenton Beach, on Anna Maria Island, up into Tampa Bay. That's [inshore](/inshore/), [redfish](/redfish/) and [snook](/snook/) water.
+From there they fish the grass flats, mangroves and docks of the bay, from Bradenton Beach, on Anna Maria Island, up into Tampa Bay. That's [inshore](/inshore/), [redfish](/redfish/) and [snook](/snook/) water.
 
 Your captain confirms the meeting point when you book, because it can change with the wind and the trip.
 
@@ -27,7 +27,7 @@ In summer, tarpon come through the bay, and our captains fish them on the bridge
 
 <img src="/images/sheepshead-nearshore.webp" alt="Angler holding a sheepshead caught nearshore off the mouth of Tampa Bay" loading="lazy" width="1400" height="1050">
 
-Nearshore water starts at the mouth of Tampa Bay and runs out to about nine miles. Capt. Gonzalez fishes it for grouper and snapper, with kingfish, cobia and the occasional blackfin tuna or wahoo. See [nearshore trips](/nearshore/).
+Nearshore water starts at the mouth of Tampa Bay and runs out to about nine miles, and all four of our captains fish it on nearshore trips. They target grouper and snapper, with kingfish, cobia and the occasional blackfin tuna or wahoo. See [nearshore trips](/nearshore/).
 
 ## Past the nine mile line: deep sea fishing
 
@@ -53,7 +53,7 @@ When the crappie bite in winter, our captains trade the bay for Lake Kissimmee, 
 |---|---|---|
 | Flats, mangroves and docks inside the bay | [Inshore](/inshore/), [Redfish](/redfish/), [Snook](/snook/), [Shark](/shark/) | $600 |
 | Bridges, passes and beaches in summer | [Tarpon](/tarpon/) | $650 |
-| Mouth of the bay to nine miles | [Nearshore](/nearshore/) | $650 |
+| Mouth of the bay to nine miles | [Nearshore](/nearshore/) | $850 |
 | Past nine miles | [Offshore and deep sea](/offshore-fishing/) | $950 |
 | Kissimmee area lakes | [Crappie](/crappie-fishing/) | $550 |
 

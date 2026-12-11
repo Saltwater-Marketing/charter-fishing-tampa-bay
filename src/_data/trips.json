@@ -29,12 +29,8 @@
     "url": "/nearshore/",
     "img": "sheepshead-nearshore",
     "alt": "Angler holding a sheepshead caught nearshore",
-    "from": "$650",
+    "from": "$850",
     "rates": [
-      [
-        "4 hrs",
-        "$650"
-      ],
       [
         "6 hrs",
         "$850"
@@ -132,7 +128,7 @@
         "$950"
       ]
     ],
-    "guests": "Up to 3 guests",
+    "guests": "Up to 4 guests",
     "line": "Mangrove edges, docks and passes. Catch and release all year, with harvest windows in spring and fall."
   },
   {
@@ -204,7 +200,7 @@
         "$1,000"
       ]
     ],
-    "guests": "Up to 6 guests",
+    "guests": "Up to 4 guests",
     "line": "Blacktips, bonnetheads, bulls, lemons and hammerheads, inside Tampa Bay."
   }
 ]

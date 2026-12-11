@@ -49,7 +49,7 @@ Three of our captains run inshore trips, each on his own boat. You can read abou
 
 Capt. Pruner fishes from Bradenton Beach up into Tampa Bay on a 23 foot Sea Pro bay boat with a 200 horsepower Suzuki, restored in 2018.
 
-Capt. Gonzalez runs a 22 foot Pathfinder with a 250 horsepower Yamaha. He was born and raised on this water.
+Capt. Gonzalez runs a 22 foot Pathfinder with a new 250 horsepower Suzuki. He was born and raised on this water.
 
 Capt. Ashmore has fished Tampa Bay and Central Florida for more than 40 years and holds a USCG Master license for vessels up to 100 gross tons.
 

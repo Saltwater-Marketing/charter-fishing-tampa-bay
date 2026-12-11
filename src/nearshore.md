@@ -2,7 +2,7 @@
 layout: trip.njk
 permalink: /nearshore/
 seoTitle: "Nearshore Fishing Charters Out of Tampa Bay | CFTB"
-description: "Nearshore fishing from the mouth of Tampa Bay out to nine miles for snapper, grouper, sheepshead & kingfish. Up to 6 guests, 4 to 8 hours from $650."
+description: "Nearshore fishing from the mouth of Tampa Bay out to nine miles for snapper, grouper, sheepshead & kingfish. Up to 6 guests, 6 or 8 hours from $850."
 h1: Nearshore Fishing Charters Out of Tampa Bay
 crumb: Nearshore
 heroImg: sheepshead-nearshore
@@ -10,12 +10,12 @@ heroAlt: Angler holding a big sheepshead caught on a nearshore trip
 opening:
   - "\"Caught a ton of grunts and some grouper,\" Dawn R. wrote after a day out with Capt. Gonzalez. Grunts and grouper are the core of nearshore bottom fishing: steady bites and fish for the cooler."
   - "Nearshore covers the water from the mouth of Tampa Bay out to about nine miles, where the offshore trips pick up."
-rates: [["4 hours","$650"],["6 hours","$850"],["8 hours","$1,000"]]
+rates: [["6 hours","$850"],["8 hours","$1,000"]]
 rateNote: Price per boat for up to 4 guests. 5th guest +$75, 6th +$150.
-captains: [["Capt. Pruner","pruner"],["Capt. Gonzalez","gonzalez"],["Capt. Ashmore","ashmore"]]
+captains: [["Capt. Pruner","pruner"],["Capt. Gonzalez","gonzalez"],["Capt. Ashmore","ashmore"],["Capt. Hahn","hahn"]]
 guests: Up to 6
 departs: "Ruskin, at 611 Destiny Dr, or a ramp your captain confirms when you book"
-times: "8:00 AM for 4, 6 or 8 hours; 1:00 PM for 4 or 6 hours"
+times: "8:00 AM for 6 or 8 hours; 1:00 PM for 6 hours"
 included: Captain, rods, reels, tackle, bait and saltwater fishing licenses
 bring: Food, drinks other than water, polarized sunglasses, sun protective clothing or sunscreen, a layer for a cool morning ride
 ---
@@ -41,7 +41,7 @@ Nearshore runs are shorter, so more of your day is spent fishing. It's the bette
 
 ## Your captain
 
-Capt. Pruner, Capt. Gonzalez and Capt. Ashmore all run nearshore trips. Capt. Gonzalez fishes from the mouth of Tampa Bay out to nine miles on his 22 foot Pathfinder. Read about each of them on [Our Captains](/about/).
+All four of our captains run nearshore trips, from the mouth of Tampa Bay out to nine miles. Read about each of them on [Our Captains](/about/).
 
 ## Nearshore questions
 
@@ -55,7 +55,7 @@ It depends on the wind. Your captain watches the forecast and calls it straight 
 
 ### Is there a four hour nearshore trip?
 
-Yes. Four hours is $650, six is $850 and eight is $1,000, for up to four guests.
+No. Nearshore trips run six hours for $850 or eight hours for $1,000, for up to four guests. If you only have four hours, an [inshore trip](/inshore/) is the better fit.
 
 ### Can we keep what we catch?
 

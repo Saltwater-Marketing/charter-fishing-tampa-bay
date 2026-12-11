@@ -19,7 +19,7 @@ intro: "Nine trips run by four captains, each on his own boat. Every price is pe
 
 ## Every trip includes
 
-Your captain, rods, reels, tackle and bait, plus bottled water and ice. Saltwater fishing licenses are covered; crappie anglers bring a Florida freshwater license. Reserve with a 10% deposit, refunded if weather cancels the trip.
+Your captain, rods, reels, tackle and bait, plus bottled water and ice, and your catch is cleaned at the dock. Saltwater fishing licenses are covered; crappie anglers bring a Florida freshwater license. Reserve with a 10% deposit, refunded if weather cancels the trip.
 
 ## Gratuity
 
@@ -27,4 +27,4 @@ Gratuity for your captain and crew is not included in the trip price and is alwa
 
 ## Where trips leave from
 
-Capt. Pruner's inshore trips leave from Ruskin, at 611 Destiny Drive. Offshore trips launch from a ramp around Tampa Bay chosen for the day's weather, and crappie trips launch on the Kissimmee area lake we're fishing that week. Your captain confirms the meeting point when you book. More on [where we fish](/tampa-bay-fishing/), and meet the captains on [Our Captains](/about/). Questions? Our [FAQ](/faq/) covers licenses, kids and weather, our [reviews page](/reviews/) shows what guests say, and you can always [contact us](/contact-us/).
+Most inshore trips leave from Hooks Waterfront Bar and Grill, 611 Destiny Drive in Ruskin, where all of our captains pick up. Offshore trips launch from a ramp around Tampa Bay chosen for the day's weather, and crappie trips launch on the Kissimmee area lake we're fishing that week. Your captain confirms the meeting point when you book. More on [where we fish](/tampa-bay-fishing/), and meet the captains on [Our Captains](/about/). Questions? Our [FAQ](/faq/) covers licenses, kids and weather, our [reviews page](/reviews/) shows what guests say, and you can always [contact us](/contact-us/).

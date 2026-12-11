@@ -2,7 +2,7 @@
 layout: trip.njk
 permalink: /snook/
 seoTitle: "Snook Fishing Charters in Tampa Bay, FL | CFTB"
-description: "Tampa Bay snook charters in the mangroves, on the flats & under the docks. Catch & release all year, harvest spring & fall. Up to 3 guests, from $600."
+description: "Tampa Bay snook charters in the mangroves, on the flats & under the docks. Catch & release all year, harvest spring & fall. Up to 4 guests, from $600."
 h1: Snook Fishing Charters in Tampa Bay
 crumb: Snook
 heroImg: snook-catch-wide
@@ -11,9 +11,9 @@ opening:
   - "On a spring trip with Capt. Gonzalez, Dennis R. landed his first legal slot snook in seven years. He wrote that it came \"after getting tired of catching Redfish.\""
   - "Snook make you work for it. They hit hard, jump, and head straight for the nearest root or piling."
 rates: [["4 hours","$600"],["6 hours","$750"],["8 hours","$950"]]
-rateNote: Price per boat for up to 3 guests.
+rateNote: Price per boat for up to 4 guests.
 captains: [["Capt. Pruner","pruner"],["Capt. Gonzalez","gonzalez"],["Capt. Ashmore","ashmore"]]
-guests: Up to 3
+guests: Up to 4
 departs: "Ruskin, at 611 Destiny Dr, or a ramp your captain confirms when you book"
 times: "8:00 AM for 4, 6 or 8 hours; 1:00 PM for 4 or 6 hours"
 included: Captain, rods, reels, tackle, bait, saltwater fishing licenses and the snook permit
@@ -23,7 +23,7 @@ bring: Food, drinks other than water, polarized sunglasses, sun protective cloth
 
 Our captains put it simply: snook are "in the bushes, on the flats, beaches and under the docks." They sit tight to cover and wait for the current to bring bait past.
 
-That means casts close to mangrove roots and dock pilings. Snook trips are kept to three anglers so everyone has a clean shot.
+That means casts close to mangrove roots and dock pilings. Snook trips are kept to four anglers so everyone has a clean shot.
 
 ## When you can keep one
 
